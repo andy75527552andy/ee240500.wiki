@@ -47,10 +47,17 @@ administrator和user的關係並不是很懂，平常也不太常碰到administr
 
 ### Other Question
 有許多的檔案我不懂作用為何？
+
 1-2
+
 u-boot.nitrogen6q 
+
 6x_upgrade
+
 FAT partition
+
 gparted
+
 1-4
+
 core-image-base-nitrogen6x-20160201162503.zip
