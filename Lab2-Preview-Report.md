@@ -31,6 +31,7 @@ kermit作為終端機使用時，會先在首頁（home directory）初始化檔
 ### Introduce to "tar"
 
 tar是Unix和類Unix系統上的壓縮工具，他可以將多個文件合併為一個文件（壓縮檔），打包後的文件名為"tar"。
+
 * **Related parts of our lab**  
 我們這次下載U-boot壓縮檔使用的就是tar，
 
@@ -40,8 +41,10 @@ root是在Unix與類Unix系統中，開啓或是停止各項服務，以及操�
 * **Related parts of our lab** 
 安裝tftpd需要動到的root的權限。
 * **Question to the lab**
-administrator和user的關係並不是很懂，平常也不太常碰到administrator這塊。還是有點不太懂。
+administrator和user的關係?
+
 安裝tftpd跟之前做的步驟有哪裡不同，導致安裝tftpd需要動到root的權限？
+
 為什麼要Set U-Boot environment for internet access？
 
 ### Other Question
