@@ -15,8 +15,7 @@ boot loader則是啟動作業系統的程式。在BIOS開機完成後，bootload
 我們前一堂課已經在外接硬碟上安裝好一套Linux的作業系統--Ubuntun。這週lab2主題為Booting an embedded Linux system，意思是要我們啓動一個嵌入式的Linux系統。而本週則是在這個系統下要我們使用到預建的kernel(內核）和root file system（根文件系統）啓動(boot)Nitrogen6X（嵌入式系統的主機板?)。
 無論用哪種方法，都會首先使用到的boot loader，這次我們採用的是U-boot。但是第一種方法是使用主機下載內核與ramdisk的使用tftp（Trivial File Transfer Protocol）的根文件系統，並開啓成一個內核與DRAM（Dynamic Random Access Memory)的分割中的RAMF。第二種是從micro SD卡存取內核，並同樣在micro SD卡啓動一個檔案系統。
 * **Question to the lab**
-嵌入式系統這門課所接觸的領域是我先前完全陌生的。這次的tutorial中有許多名詞我就算經過查資料後也不十分清楚實際的意義與運行原理。不過有一些經過查資料後發現其實且平時就熟悉windows作業系統的我們也有接觸過。
-以下是我對一些名詞的理解，但都不是非常確定像是我第一接觸root file system（根文件系統）這個名詞。後來發現根文件系統是包括在一個硬碟分區的目錄結構，就像平常熟悉的C槽與D槽。而我們要啓動一個作業系統，必定要建立起硬碟的目錄。此外，第一種方法中的ramdisk則是利用RAM模擬作為硬體使用。
+
 
 為什麼要在板子的快閃記憶體上安裝U-boot呢？
 imx_usb_loader的目的是什麼啊？tutorial的這段是答案嗎？“Download imx_usb_loader.tar.bz2 and move it to ~/lab2 (Files are downloaded to ~/Downloads by default). This library allows us to send commands from hosts to the boards, Nitrogen6X.”
@@ -46,6 +45,10 @@ administrator和user的關係並不是很懂，平常也不太常碰到administr
 為什麼要Set U-Boot environment for internet access？
 
 ### Other Question
+
+嵌入式系統這門課所接觸的領域是我完全陌生的。這次的tutorial中有許多名詞我就算經過查資料後也不十分清楚實際的意義與運行原理。不過有一些經過查資料後發現其實且平時就熟悉windows作業系統的我們也有接觸過。
+以下是我對一些名詞的理解，但都不是非常確定像是我第一接觸root file system（根文件系統）這個名詞。後來發現根文件系統是包括在一個硬碟分區的目錄結構，就像平常熟悉的C槽與D槽。而我們要啓動一個作業系統，必定要建立起硬碟的目錄。此外，第一種方法中的ramdisk則是利用RAM模擬作為硬體使用。
+
 有許多的檔案我不懂作用為何？
 
 1-2
