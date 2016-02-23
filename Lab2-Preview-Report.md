@@ -1,16 +1,10 @@
-# Lab1 Preview Report 
+# Lab2 Preview Report 
 ### Topics
 * Introduce to "booting and boot loader"
 * Introduce to "kermit"
 * Introduce to "tar"
 * Introduce to "root"
 * Introduce to "tar"
-
-但是第一種方法是使用主機下載內核與“ramdisk rootfs with tftp（Trivial File Transfer Protocol）”，並開啓成一個內核與DRAM的分割中的RAMF。
-The goal of the lab is to boot embedded Linux for Nitrogen6X (Freescale imx.6 SoC) with prebuilt kernel and rootfs. We will demonstrate two different booting procedures. Both will first boot into U-boot (bootloader). 
-The first method will download kernel and ramdisk rootfs with tftp from the host and boot into the kernel with a ramfs partition residing in DRAM. 
-The second method retrieve a kernel from micro SD card and boot with a filesystem also in micro SD (ext3 partition).
-
 
 ### Introduce to "booting and boot loader"
 * **Introduction**
@@ -26,10 +20,7 @@ boot loader則是啟動作業系統的程式。在BIOS開機完成後，bootload
 
 為什麼要在板子的快閃記憶體上安裝U-boot呢？
 imx_usb_loader的目的是什麼啊？tutorial的這段是答案嗎？“Download imx_usb_loader.tar.bz2 and move it to ~/lab2 (Files are downloaded to ~/Downloads by default). This library allows us to send commands from hosts to the boards, Nitrogen6X.”
-下面的檔案我不懂作用為何？
-u-boot.nitrogen6q and 6x_upgrade
-FAT partition？
-gparted？
+
 
 
 ### Introduce to "kermit"
@@ -54,4 +45,12 @@ administrator和user的關係並不是很懂，平常也不太常碰到administr
 安裝tftpd跟之前做的步驟有哪裡不同，導致安裝tftpd需要動到root的權限？
 為什麼要Set U-Boot environment for internet access？
 
-
+### Other Question
+有許多的檔案我不懂作用為何？
+1-2
+u-boot.nitrogen6q 
+6x_upgrade
+FAT partition
+gparted
+1-4
+core-image-base-nitrogen6x-20160201162503.zip
