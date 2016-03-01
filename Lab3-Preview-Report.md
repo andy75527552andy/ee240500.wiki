@@ -37,3 +37,6 @@ CMake 是「Cross Platform Make」的縮寫，是開放原始碼的跨平台的�
 * **Questions about the topic or our lab**
 
 1-4步驟的"p" option是什麼意思？
+
+### other question
+我看不太懂這次用到的應向黨的概念
