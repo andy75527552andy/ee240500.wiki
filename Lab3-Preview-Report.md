@@ -13,6 +13,7 @@
     這次實驗的目的就是實際安裝一個 Cross-compiler（這次使用ARM GCC）在Ubuntu Linux的作業系統下，使用ARM架構可以在不同環境下編譯各種程式，包含 kernel（內核）, application （應用程式）還有 libraries（函式庫）等等。tool chains
 
 * **Questions about the topic or our lab**
+建立$PRJROOT目錄的目的？
 
 我不太懂這次Cross-compiler是cross 哪兩個東西之間的compiler？Ubuntun和誰嗎？還是系統平台是另外一種意義呢？
 
@@ -25,6 +26,7 @@ g++的作用？
 OpenCV的作用？
 
 module是什麼東西啊？
+
 ### CMake
 * **Introduction** 
 CMake 是「Cross Platform Make」的縮寫，是開放原始碼的跨平台的自動化建置系統。CMake 並不直接建構出最終的軟體，而是依照平台、編譯器產生標準的建構檔（如 Unix Makefile 或 Microsoft Visual Studio 的 projects/workspaces），然後再依一般的建置方式使用。我的理解是CMake先依照所處的平台（？）以及不同的編譯器，產生標準的建構檔（？），再去進行其他動作。它的特色是可以依照所處的平台使用其原本應有的方式建構，而不隨建構內容而動。
