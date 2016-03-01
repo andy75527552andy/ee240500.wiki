@@ -25,7 +25,7 @@ g++的作用？
 
 OpenCV的作用？
 
-module是什麼東西啊？
+make uImage還有module的意義？
 
 ### CMake
 * **Introduction** 
