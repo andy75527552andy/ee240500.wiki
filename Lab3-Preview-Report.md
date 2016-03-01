@@ -31,5 +31,6 @@ CMake 是「Cross Platform Make」的縮寫，是開放原始碼的跨平台的�
 在步驟1-4，我們這次使用cmake去設定我們的cross compiler去compile "OpenCV"
 
 * **Questions about the topic or our lab**
+
 1-4步驟的"p" option是什麼意思？
 
