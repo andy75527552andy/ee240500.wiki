@@ -15,15 +15,13 @@
 * **Questions about the topic or our lab**
 
 我不太懂這次Cross-compiler是cross 哪兩個東西之間的compiler？Ubuntun和誰嗎？還是系統平台是另外一種意義呢？
-
 cross-compiler 還有 tool chains 是連在一起還是分開的兩個詞？
-
 g++的作用？
-
 OpenCV的作用？
 
 ### CMake
 * **Introduction** 
-CMake 是「Cross Platform Make」的縮寫，是開放原始碼的跨平台的自動化建置系統。我的理解釋
+CMake 是「Cross Platform Make」的縮寫，是開放原始碼的跨平台的自動化建置系統。CMake 並不直接建構出最終的軟體，而是依照平台、編譯器產生標準的建構檔（如 Unix Makefile 或 Microsoft Visual Studio 的 projects/workspaces），然後再依一般的建置方式使用。我的理解是CMake先依照所處的平台（？）以及不同的編譯器，產生標準的建構檔（？），再去進行其他動作。它的特色是可以依照所處的平台使用其原本應有的方式建構，而不隨建構內容而動。
 * **Related parts of our lab**  
+
 * **Questions about the topic or our lab**
