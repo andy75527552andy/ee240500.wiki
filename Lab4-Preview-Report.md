@@ -7,9 +7,11 @@
 * **Introduction**  
 Network file systems(NSF)，網路檔案系統，是使不同系統的電腦之間，分享個別檔案服務的伺服器，由美國SUN公司所開發。NFS伺服器使電腦將網路上的遠端目錄掛載在本地端的電腦上，使在自己的電腦上使用遠端的檔案夾的內容，使遠端的目錄看起來跟在自己電腦中的磁碟分割槽一樣。(partition) 
 * **Related parts of our lab**  
-NSF是我們這一次主要修改的對象。我們要將它下載並安裝進我們的kernel裡面，在重新在kermit上面comopile一次。
+NSF是我們這一次主要修改的對象。我們要將它下載並安裝進我們主機並在kernel裡面recompile，在重新用kermit在板子上面安裝一次，使我們的板子能夠分享主機的目錄（/mnt/rfs），也就是將主機的（/mnt/rfs）掛載到板子上的（/mnt/arm_root）？
 * **Questions about the topic or our lab**
-1-2要下載的package是要幹嘛的？
+/mnt/rfs 跟$PRJROOT/rootfs的關係是什麼？
+nfs-utils-client是要幹嘛的？
+1-2要下載的rpm package是要幹嘛的？
 
 ### /etc/exports
 * **Introduction**  
