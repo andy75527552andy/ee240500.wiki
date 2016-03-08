@@ -9,9 +9,13 @@ Network file systems(NSF)，網路檔案系統，是使不同系統的電腦之�
 * **Related parts of our lab**  
 NSF是我們這一次主要修改的對象。我們要將它下載並安裝進我們主機並在kernel裡面recompile，在重新用kermit在板子上面安裝一次，使我們的板子能夠分享主機的目錄（/mnt/rfs），也就是將主機的（/mnt/rfs）掛載到板子上的（/mnt/arm_root）？
 * **Questions about the topic or our lab**
+也就是將主機的（/mnt/rfs）掛載到板子上的（/mnt/arm_root）嗎還是板子的root阿？
 /mnt/rfs 跟$PRJROOT/rootfs的關係是什麼？
 nfs-utils-client是要幹嘛的？
 1-2要下載的rpm package是要幹嘛的？
+permission bits 755是什麼，為什麼是755?
+1-4的bootcmd是什麼？
+1-4的Reload要幹嘛？
 
 ### /etc/exports
 * **Introduction**  
